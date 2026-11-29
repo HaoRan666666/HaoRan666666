@@ -10,6 +10,8 @@
   <a href="https://space.bilibili.com/150174163"><img src="https://img.shields.io/badge/Bilibili-8A345B?style=flat-square&amp;logo=bilibili&amp;logoColor=white" alt="Bilibili"></a>
 </p>
 
+<p align="center"><strong>English</strong> · <a href="./README_CN.md">简体中文</a></p>
+
 ---
 
 ## 👋 About Me
@@ -51,10 +53,6 @@ I'm an undergraduate at Nanchang Hangkong University focused on reinforcement le
 | **Perceptive Quadruped Locomotion** | MJLab, Unitree Go2, CNN + GRU depth encoding, teacher–student training inspired by Extreme Parkour | Vision-based stair climbing and gap crossing in simulation, with exploratory work on stepping-stone terrain | [Dog_mjlab (visual stair training)](https://github.com/HaoRan666666/Dog_mjlab) |
 | **Humanoid Robot Locomotion** | Isaac Lab, AMP, Mimic, motion retargeting | Human-like gait, dance imitation, and autonomous get-up with Sim-to-Sim validation | — |
 | **Model-Based Motion Control** | LQR, VMC, state-space and dynamics modeling, state observers | Wheeled-leg chassis stabilization and rough-terrain traversal, plus quadruped gait control | [Balance_chassis](https://github.com/HaoRan666666/Balance_chassis) · [Dog_VMC](https://github.com/HaoRan666666/Dog_VMC) |
-
-<a href="https://github.com/HaoRan666666/Robocon_Wheeldog_2026#motion-showcase"><img src="https://raw.githubusercontent.com/HaoRan666666/Robocon_Wheeldog_2026/main/docs/media/platform_mujoco.gif" width="400" alt="WheelDog climbing an 85 cm platform in MuJoCo simulation"></a>
-
-*WheelDog platform climbing in MuJoCo.*
 
 ---
 

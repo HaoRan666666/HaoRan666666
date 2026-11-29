@@ -1,7 +1,7 @@
 <h1 align="center">Haoran Xu</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?size=22&amp;duration=2600&amp;pause=1200&amp;color=4F76BA&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=48&amp;lines=%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%80%E6%9C%AF%3B%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%3B%E8%BF%90%E5%8A%A8%E6%8E%A7%E5%88%B6" alt="机器人技术 · 强化学习 · 运动控制">
+  <img src="https://readme-typing-svg.demolab.com/?size=22&amp;duration=2600&amp;pause=1200&amp;color=4F76BA&amp;center=true&amp;vCenter=true&amp;width=480&amp;height=48&amp;lines=%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%80%E6%9C%AF%3B%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%3B%E8%BF%90%E5%8A%A8%E6%8E%A7%E5%88%B6" alt="机器人 · 强化学习 · 运动控制">
 </p>
 
 <p align="center">
@@ -16,13 +16,13 @@
 
 ## 👋 个人简介
 
-我目前就读于南昌航空大学本科，专注于机器人强化学习运动控制。项目涵盖四足、四轮足及人形机器人，涉及基于模型的控制、强化学习策略训练、Sim-to-Sim 跨仿真验证与轮足机器人实机部署。
+我目前就读于南昌航空大学本科，专注于机器人强化学习运动控制。项目涵盖双轮足、四足、四轮足及人形机器人，涉及基于模型的控制、强化学习策略训练、Sim-to-Sim 跨仿真验证与轮足机器人实机部署。
 
 ---
 
 ## 🔬 研究方向
 
-**足式机器人强化学习** · **视觉感知运动控制** · **敏捷运动与跑酷** · **教师–学生策略蒸馏** · **Sim-to-Real 仿真到实机迁移**
+**四足与四轮足机器人感知跑酷** · **人形机器人运动控制**
 
 ---
 
@@ -43,8 +43,8 @@
 | 项目 | 技术路线 | 核心工作 | 代码仓库 |
 | --- | --- | --- | --- |
 | **四轮足机器人运动控制** | Isaac Lab、PPO、非对称 Actor–Critic、地形课程学习、地形自适应奖励 | 在 MuJoCo 中进行 Sim-to-Sim 验证，使用 C++、ROS 2 和 ONNX Runtime 完成轮足实机部署 | [Robocon_Wheeldog_2026](https://github.com/HaoRan666666/Robocon_Wheeldog_2026) · [Dog_train](https://github.com/HaoRan666666/Dog_train) · [Dog_deploy](https://github.com/HaoRan666666/Dog_deploy) |
-| **四足机器人视觉感知运动控制** | MJLab、Unitree Go2、CNN + GRU 深度图像编码、参考 Extreme Parkour 的教师–学生训练框架 | 在仿真中验证视觉台阶攀爬和跨沟，探索梅花桩地形通行 | [Dog_mjlab（视觉台阶训练）](https://github.com/HaoRan666666/Dog_mjlab) |
-| **人形机器人运动控制** | Isaac Lab、AMP、Mimic、动作重定向 | 拟人步态、舞蹈动作模仿、自主起身及 Sim-to-Sim 验证 | — |
+| **四足机器人视觉感知运动控制** | MJLab、CNN + GRU 深度图像编码、Teacher-Student | 在仿真中验证视觉台阶攀爬、跨沟和梅花桩地形通行 | [Dog_mjlab](https://github.com/HaoRan666666/Dog_mjlab) |
+| **人形机器人运动控制** | Isaac Lab、AMP、Mimic、动作重定向 | 拟人步态、舞蹈动作模仿、自主起身及 Sim-to-Sim 验证 | 前司暂未开源 |
 | **基于模型的运动控制** | LQR、VMC、状态空间建模、动力学建模、状态观测器 | 轮腿底盘平衡控制与复杂地形通行，以及四足步态控制 | [Balance_chassis](https://github.com/HaoRan666666/Balance_chassis) · [Dog_VMC](https://github.com/HaoRan666666/Dog_VMC) |
 
 ---

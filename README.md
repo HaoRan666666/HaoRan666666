@@ -16,12 +16,12 @@
 
 ## 👋 About Me
 
-I'm an undergraduate at Nanchang Hangkong University focused on reinforcement learning for robot locomotion. I work with quadrupeds, four-wheeled legged robots, and humanoids. My work spans model-based control, policy training, Sim-to-Sim validation, and deployment on wheeled-legged hardware.
+I'm an undergraduate at Nanchang Hangkong University focused on reinforcement learning for robot locomotion. My projects cover two-wheeled legged robots, quadrupeds, four-wheeled legged robots, and humanoids. My work spans model-based control, policy training, Sim-to-Sim validation, and deployment on wheeled-legged hardware.
 
 <details>
 <summary>中文个人简介</summary>
 
-我目前就读于南昌航空大学本科，专注于机器人强化学习运动控制。项目涵盖四足、四轮足及人形机器人，涉及传统模型控制、强化学习策略训练、Sim-to-Sim 验证与轮足机器人实机部署。
+我目前就读于南昌航空大学本科，专注于机器人强化学习运动控制。项目涵盖双轮足、四足、四轮足及人形机器人，涉及基于模型的控制、强化学习策略训练、Sim-to-Sim 跨仿真验证与轮足机器人实机部署。
 
 </details>
 
@@ -29,7 +29,7 @@ I'm an undergraduate at Nanchang Hangkong University focused on reinforcement le
 
 ## 🔬 Current Research
 
-**Reinforcement Learning for Legged Robots** · **Perceptive Locomotion** · **Agile Locomotion & Parkour** · **Teacher–Student Policy Distillation** · **Sim-to-Real Transfer**
+**Perceptive Parkour for Quadrupeds and Four-Wheeled Legged Robots** · **Humanoid Motion Control**
 
 ---
 
@@ -37,9 +37,9 @@ I'm an undergraduate at Nanchang Hangkong University focused on reinforcement le
 
 **Simulation results**
 
-- **Robocon WheelDog** — climbed an **85 cm** platform, traversed **25 cm** steps without vision, balanced and drove on its rear wheels, and recovered autonomously from a fall. [Isaac Lab and MuJoCo demos](https://github.com/HaoRan666666/Robocon_Wheeldog_2026#motion-showcase)
+- **Robocon WheelDog** (four-wheeled legged robot) — climbed an **85 cm** platform, traversed **25 cm** steps without vision, balanced and drove on its rear wheels, and recovered autonomously from a fall. [Isaac Lab and MuJoCo demos](https://github.com/HaoRan666666/Robocon_Wheeldog_2026#motion-showcase)
 - **Unitree Go2** — climbed **25 cm** steps using depth vision and crossed gaps up to **80 cm** wide.
-- **21-DoF humanoid** — reached **2 m/s** walking speed and achieved a **95%** get-up success rate.
+- **21-DoF humanoid** — reached a top walking speed of **2 m/s** and achieved a **95%** get-up success rate.
 
 **Hardware deployment** — C++ and ROS 2 runtime for ONNX policy inference and CAN motor control on the four-wheeled legged robot. [Dog_deploy](https://github.com/HaoRan666666/Dog_deploy)
 
@@ -49,9 +49,9 @@ I'm an undergraduate at Nanchang Hangkong University focused on reinforcement le
 
 | Project | Approach | Core work | Repository |
 | --- | --- | --- | --- |
-| **Wheel-Legged Robot Locomotion** | Isaac Lab, PPO, asymmetric actor–critic, terrain curriculum and terrain-adaptive rewards | Sim-to-Sim validation in MuJoCo and C++/ROS 2 deployment with ONNX Runtime | [Robocon_Wheeldog_2026](https://github.com/HaoRan666666/Robocon_Wheeldog_2026) · [Dog_train](https://github.com/HaoRan666666/Dog_train) · [Dog_deploy](https://github.com/HaoRan666666/Dog_deploy) |
-| **Perceptive Quadruped Locomotion** | MJLab, Unitree Go2, CNN + GRU depth encoding, teacher–student training inspired by Extreme Parkour | Vision-based stair climbing and gap crossing in simulation, with exploratory work on stepping-stone terrain | [Dog_mjlab (visual stair training)](https://github.com/HaoRan666666/Dog_mjlab) |
-| **Humanoid Robot Locomotion** | Isaac Lab, AMP, Mimic, motion retargeting | Human-like gait, dance imitation, and autonomous get-up with Sim-to-Sim validation | — |
+| **Four-Wheeled Legged Robot Locomotion** | Isaac Lab, PPO, asymmetric actor–critic, terrain curriculum and terrain-adaptive rewards | Sim-to-Sim validation in MuJoCo and hardware deployment with C++, ROS 2, and ONNX Runtime | [Robocon_Wheeldog_2026](https://github.com/HaoRan666666/Robocon_Wheeldog_2026) · [Dog_train](https://github.com/HaoRan666666/Dog_train) · [Dog_deploy](https://github.com/HaoRan666666/Dog_deploy) |
+| **Vision-Based Quadruped Locomotion** | MJLab, CNN + GRU depth image encoding, teacher–student training | Validated vision-based stair climbing, gap crossing, and stepping-stone traversal in simulation | [Dog_mjlab](https://github.com/HaoRan666666/Dog_mjlab) |
+| **Humanoid Robot Locomotion** | Isaac Lab, AMP, Mimic, motion retargeting | Human-like gait, dance imitation, and autonomous get-up with Sim-to-Sim validation | Source code has yet to be released by my former employer |
 | **Model-Based Motion Control** | LQR, VMC, state-space and dynamics modeling, state observers | Wheeled-leg chassis stabilization and rough-terrain traversal, plus quadruped gait control | [Balance_chassis](https://github.com/HaoRan666666/Balance_chassis) · [Dog_VMC](https://github.com/HaoRan666666/Dog_VMC) |
 
 ---
